@@ -1,4 +1,4 @@
-# 🏨 Hotel Reservation System (Otel Rezervasyon Sistemi)
+# 🏨 Hotel Reservation System: book, change or cancel a room from one desktop app
 
 <p>
   <img src="https://img.shields.io/badge/Java-007396?logo=openjdk&logoColor=white" />
@@ -11,6 +11,18 @@
 A desktop **hotel reservation system** built with **JavaFX** (FXML UI), **Maven**, and a
 **MySQL** backend. Users can sign up, log in, browse rooms and services, and create, change,
 or cancel reservations through a multi-page graphical interface.
+
+**English** · [Türkçe](README.tr.md)
+
+## What is this?
+
+Booking a hotel room should take a few clicks, not a phone call. This desktop app lets a guest sign in, choose a Standard, Studio or King room for their dates, and later change or cancel the booking themselves. It also shows the hotel's extras, such as the food menu, sport and spa. Rooms and users live in a MySQL database, and ready-made SQL scripts set it up in a minute.
+
+- **Full booking cycle:** book, change and cancel, all in one place.
+- **Three room types:** Standard, Studio and King, each with its own dates.
+- **Quick setup:** two SQL scripts create the users and rooms tables with sample data.
+
+![Booking a hotel room, step by step](docs/images/how_it_works_en.svg)
 
 ---
 
@@ -26,6 +38,9 @@ or cancel reservations through a multi-page graphical interface.
 ---
 
 ## 🏗️ Architecture
+
+<details>
+<summary>Detailed architecture</summary>
 
 ```mermaid
 flowchart TD
@@ -47,6 +62,8 @@ flowchart TD
     Logic --> DB
     DB --> MySQL[("MySQL<br/>users · rooms")]
 ```
+
+</details>
 
 ---
 
